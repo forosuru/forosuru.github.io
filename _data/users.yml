@@ -1823,12 +1823,12 @@
     feed-public: 1
     follow: 0
     fork: 7
-    git-merge: 13
+    git-merge: 14
     public: 0
     release: 0
     repo: 3
     sponsor: 0
-    total: 24
+    total: 25
     watch_started: 0
   intra: aschnapp
   login: aschnapp
